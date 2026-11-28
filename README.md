@@ -1,9 +1,9 @@
 # Assignment 6 – Technical Analysis using R, Visualization Phase
 
-**Name:** [Your Name]
+**Name:** [palvi-lekhi]
 **Course:** BDA400 – Data Science Tools and Techniques
 **Assignment title:** Technical Analysis using R, Visualization Phase
-**Repository link:** [https://github.com/your-username/TechnicalAnalysis](https://github.com/your-username/TechnicalAnalysis)
+**Repository link:** [https://github.com/palvi-lekhi/TechnicalAnalysis](https://github.com/your-username/TechnicalAnalysis)
 
 ## Project description
 
